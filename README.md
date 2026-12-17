@@ -139,7 +139,7 @@ O programa possui verificações para evitar cálculos com informações inváli
 ##  7. Estrutura do Projeto
 
 ```text
-simulador-credito/
+simulador_credito/
 │
 ├── credito.py
 └── README.md
@@ -156,13 +156,13 @@ git clone URL_DO_REPOSITORIO
 2. Entre na pasta do projeto:
 
 ```bash
-cd simulador-credito
+cd simulador_credito
 ```
 
 3. Execute o programa:
 
 ```bash
-python main.py
+python credito.py
 ```
 
 ##  9. Considerações Finais
