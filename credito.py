@@ -64,7 +64,7 @@ def main():
         print(f"Valor financiado: R$ {valor:.2f}")
         print(f"Quantidade de parcelas: {meses}")
         print(f"Valor da parcela: R$ {parcela:.2f}")
-        print(f"Valor total: R${parcela*meses:.2f}")
+        print(f"Valor total: R$ {parcela*meses:.2f}")
 
         renda = float(input("Digite sua renda mensal: R$ "))
 
