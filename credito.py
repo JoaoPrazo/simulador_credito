@@ -6,16 +6,16 @@ def taxa_por_score(score):
         return None
 
     elif score >= 750:
-        return 4
+        return 1
 
     elif score >= 500:
-        return 3
-
-    elif score >= 250:
         return 2
 
+    elif score >= 250:
+        return 3
+
     else:
-        return 1
+        return 4
 
 
 def calcular_parcela(valor, taxa, meses):
