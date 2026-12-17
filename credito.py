@@ -6,16 +6,16 @@ def taxa_por_score(score):
         return None
 
     elif score >= 750:
-        return 1
+        return 4
 
     elif score >= 500:
-        return 2
-
-    elif score >= 250:
         return 3
 
+    elif score >= 250:
+        return 2
+
     else:
-        return 4
+        return 1
 
 
 def calcular_parcela(valor, taxa, meses):
@@ -64,6 +64,7 @@ def main():
         print(f"Valor financiado: R$ {valor:.2f}")
         print(f"Quantidade de parcelas: {meses}")
         print(f"Valor da parcela: R$ {parcela:.2f}")
+        print(f"Valor total: R${parcela*meses}")
 
         renda = float(input("Digite sua renda mensal: R$ "))
 
